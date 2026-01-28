@@ -1,0 +1,945 @@
+{
+  "updated_at": "2026-01-28T06:28:55.384277+00:00",
+  "total_records": 891709,
+  "total_hours": 1000,
+  "coins": {
+    "Bitcoin": {
+      "0-10 мин": {
+        "count": 36343,
+        "avg_yes": 0.5079,
+        "avg_no": 0.4921,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.1182,
+        "no_volatility": 0.1182,
+        "avg_velocity": 0.0042,
+        "avg_momentum": 0.0032,
+        "dust_1pct": 0.0,
+        "dust_2pct": 0.0,
+        "dust_3pct": 0.0,
+        "dust_5pct": 0.0,
+        "dust_10pct": 0.0,
+        "dust_15pct": 0.14,
+        "dust_20pct": 0.96,
+        "ponr_70pct": 9.49,
+        "ponr_75pct": 3.88,
+        "ponr_80pct": 0.99,
+        "ponr_85pct": 0.15,
+        "ponr_90pct": 0.0,
+        "ponr_95pct": 0.0
+      },
+      "10-20 мин": {
+        "count": 37670,
+        "avg_yes": 0.5142,
+        "avg_no": 0.4858,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.1865,
+        "no_volatility": 0.1865,
+        "avg_velocity": 0.0056,
+        "avg_momentum": 0.0052,
+        "dust_1pct": 0.0,
+        "dust_2pct": 0.0,
+        "dust_3pct": 0.0,
+        "dust_5pct": 0.04,
+        "dust_10pct": 0.82,
+        "dust_15pct": 3.53,
+        "dust_20pct": 9.88,
+        "ponr_70pct": 32.45,
+        "ponr_75pct": 19.46,
+        "ponr_80pct": 10.06,
+        "ponr_85pct": 3.62,
+        "ponr_90pct": 0.84,
+        "ponr_95pct": 0.05
+      },
+      "20-30 мин": {
+        "count": 37576,
+        "avg_yes": 0.5153,
+        "avg_no": 0.4847,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.236,
+        "no_volatility": 0.236,
+        "avg_velocity": -0.0132,
+        "avg_momentum": 0.0011,
+        "dust_1pct": 0.03,
+        "dust_2pct": 0.25,
+        "dust_3pct": 0.3,
+        "dust_5pct": 0.93,
+        "dust_10pct": 5.48,
+        "dust_15pct": 13.75,
+        "dust_20pct": 23.96,
+        "ponr_70pct": 50.12,
+        "ponr_75pct": 37.93,
+        "ponr_80pct": 24.25,
+        "ponr_85pct": 14.03,
+        "ponr_90pct": 5.61,
+        "ponr_95pct": 0.96
+      },
+      "30-40 мин": {
+        "count": 37522,
+        "avg_yes": 0.4927,
+        "avg_no": 0.5073,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.2907,
+        "no_volatility": 0.2907,
+        "avg_velocity": -0.0455,
+        "avg_momentum": -0.0024,
+        "dust_1pct": 0.79,
+        "dust_2pct": 2.01,
+        "dust_3pct": 3.23,
+        "dust_5pct": 7.65,
+        "dust_10pct": 21.42,
+        "dust_15pct": 31.88,
+        "dust_20pct": 41.83,
+        "ponr_70pct": 61.12,
+        "ponr_75pct": 51.66,
+        "ponr_80pct": 42.17,
+        "ponr_85pct": 32.23,
+        "ponr_90pct": 21.67,
+        "ponr_95pct": 7.81
+      },
+      "40-50 мин": {
+        "count": 37489,
+        "avg_yes": 0.4869,
+        "avg_no": 0.5131,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.3582,
+        "no_volatility": 0.3582,
+        "avg_velocity": 0.009,
+        "avg_momentum": 0.0006,
+        "dust_1pct": 5.59,
+        "dust_2pct": 12.66,
+        "dust_3pct": 18.58,
+        "dust_5pct": 28.86,
+        "dust_10pct": 44.96,
+        "dust_15pct": 54.35,
+        "dust_20pct": 61.94,
+        "ponr_70pct": 75.62,
+        "ponr_75pct": 68.95,
+        "ponr_80pct": 62.13,
+        "ponr_85pct": 54.69,
+        "ponr_90pct": 45.26,
+        "ponr_95pct": 29.43
+      },
+      "50-60 мин": {
+        "count": 37472,
+        "avg_yes": 0.4827,
+        "avg_no": 0.5173,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.4366,
+        "no_volatility": 0.4366,
+        "avg_velocity": -0.0129,
+        "avg_momentum": -0.0019,
+        "dust_1pct": 40.78,
+        "dust_2pct": 50.7,
+        "dust_3pct": 57.57,
+        "dust_5pct": 65.47,
+        "dust_10pct": 74.87,
+        "dust_15pct": 80.15,
+        "dust_20pct": 84.28,
+        "ponr_70pct": 90.21,
+        "ponr_75pct": 87.56,
+        "ponr_80pct": 84.43,
+        "ponr_85pct": 80.36,
+        "ponr_90pct": 75.11,
+        "ponr_95pct": 66.0
+      }
+    },
+    "Ethereum": {
+      "0-10 мин": {
+        "count": 36257,
+        "avg_yes": 0.5044,
+        "avg_no": 0.4956,
+        "avg_spread": 0.0,
+        "yes_volatility": 0.128,
+        "no_volatility": 0.128,
+        "avg_velocity": -0.0018,
+        "avg_momentum": 0.0092,
+        "dust_1pct": 0.0,
+        "dust_2pct": 0.0,
+        "dust_3pct": 0.0,
+        "dust_5pct": 0.0,
+        "dust_10pct": 0.09,
+        "dust_15pct": 0.54,
+        "dust_20pct": 1.83,
+        "ponr_70pct": 12.51,
+        "ponr_75pct": 5.22,
+        "ponr_80pct": 1.98,
+        "ponr_85pct": 0.58,
+        "ponr_90pct": 0.1,
+        "ponr_95pct": 0.0
+      },
+      "10-20 мин": {
+        "count": 37613,
+        "avg_yes": 0.5063,
+        "avg_no": 0.4937,
+        "avg_spread": 0.0,
+        "yes_volatility": 0.2075,
+        "no_volatility": 0.2075,
+        "avg_velocity": -0.0137,
+        "avg_momentum": 0.0094,
+        "dust_1pct": 0.0,
+        "dust_2pct": 0.0,
+        "dust_3pct": 0.05,
+        "dust_5pct": 0.27,
+        "dust_10pct": 3.0,
+        "dust_15pct": 7.26,
+        "dust_20pct": 15.44,
+        "ponr_70pct": 38.89,
+        "ponr_75pct": 26.41,
+        "ponr_80pct": 15.93,
+        "ponr_85pct": 7.57,
+        "ponr_90pct": 3.15,
+        "ponr_95pct": 0.32
+      },
+      "20-30 мин": {
+        "count": 37540,
+        "avg_yes": 0.4991,
+        "avg_no": 0.5009,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.2647,
+        "no_volatility": 0.2647,
+        "avg_velocity": -0.0097,
+        "avg_momentum": 0.0033,
+        "dust_1pct": 0.0,
+        "dust_2pct": 0.0,
+        "dust_3pct": 0.72,
+        "dust_5pct": 3.01,
+        "dust_10pct": 10.9,
+        "dust_15pct": 21.55,
+        "dust_20pct": 33.45,
+        "ponr_70pct": 58.25,
+        "ponr_75pct": 46.11,
+        "ponr_80pct": 34.13,
+        "ponr_85pct": 22.16,
+        "ponr_90pct": 11.35,
+        "ponr_95pct": 3.28
+      },
+      "30-40 мин": {
+        "count": 37536,
+        "avg_yes": 0.4866,
+        "avg_no": 0.5134,
+        "avg_spread": 0.0,
+        "yes_volatility": 0.324,
+        "no_volatility": 0.324,
+        "avg_velocity": -0.021,
+        "avg_momentum": 0.0058,
+        "dust_1pct": 0.98,
+        "dust_2pct": 3.8,
+        "dust_3pct": 7.22,
+        "dust_5pct": 15.01,
+        "dust_10pct": 31.34,
+        "dust_15pct": 43.37,
+        "dust_20pct": 52.35,
+        "ponr_70pct": 69.66,
+        "ponr_75pct": 61.75,
+        "ponr_80pct": 52.79,
+        "ponr_85pct": 43.84,
+        "ponr_90pct": 32.15,
+        "ponr_95pct": 15.81
+      },
+      "40-50 мин": {
+        "count": 37487,
+        "avg_yes": 0.4909,
+        "avg_no": 0.5091,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.3788,
+        "no_volatility": 0.3788,
+        "avg_velocity": 0.0267,
+        "avg_momentum": 0.0061,
+        "dust_1pct": 8.93,
+        "dust_2pct": 17.65,
+        "dust_3pct": 26.4,
+        "dust_5pct": 37.85,
+        "dust_10pct": 51.13,
+        "dust_15pct": 60.15,
+        "dust_20pct": 68.15,
+        "ponr_70pct": 80.97,
+        "ponr_75pct": 75.12,
+        "ponr_80pct": 68.51,
+        "ponr_85pct": 60.67,
+        "ponr_90pct": 51.56,
+        "ponr_95pct": 38.74
+      },
+      "50-60 мин": {
+        "count": 37469,
+        "avg_yes": 0.4936,
+        "avg_no": 0.5064,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.4479,
+        "no_volatility": 0.4479,
+        "avg_velocity": -0.0061,
+        "avg_momentum": -0.0013,
+        "dust_1pct": 50.27,
+        "dust_2pct": 58.23,
+        "dust_3pct": 63.99,
+        "dust_5pct": 72.23,
+        "dust_10pct": 79.8,
+        "dust_15pct": 83.64,
+        "dust_20pct": 86.83,
+        "ponr_70pct": 91.7,
+        "ponr_75pct": 89.64,
+        "ponr_80pct": 87.05,
+        "ponr_85pct": 83.85,
+        "ponr_90pct": 80.09,
+        "ponr_95pct": 72.77
+      }
+    },
+    "Solana": {
+      "0-10 мин": {
+        "count": 35772,
+        "avg_yes": 0.5061,
+        "avg_no": 0.4939,
+        "avg_spread": 0.0,
+        "yes_volatility": 0.1263,
+        "no_volatility": 0.1263,
+        "avg_velocity": -0.0026,
+        "avg_momentum": 0.0051,
+        "dust_1pct": 0.0,
+        "dust_2pct": 0.0,
+        "dust_3pct": 0.0,
+        "dust_5pct": 0.01,
+        "dust_10pct": 0.29,
+        "dust_15pct": 0.75,
+        "dust_20pct": 1.64,
+        "ponr_70pct": 12.59,
+        "ponr_75pct": 4.75,
+        "ponr_80pct": 1.82,
+        "ponr_85pct": 0.81,
+        "ponr_90pct": 0.32,
+        "ponr_95pct": 0.02
+      },
+      "10-20 мин": {
+        "count": 37409,
+        "avg_yes": 0.5045,
+        "avg_no": 0.4955,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.1964,
+        "no_volatility": 0.1964,
+        "avg_velocity": -0.0045,
+        "avg_momentum": 0.0029,
+        "dust_1pct": 0.0,
+        "dust_2pct": 0.0,
+        "dust_3pct": 0.02,
+        "dust_5pct": 0.61,
+        "dust_10pct": 2.91,
+        "dust_15pct": 6.1,
+        "dust_20pct": 12.1,
+        "ponr_70pct": 34.98,
+        "ponr_75pct": 22.15,
+        "ponr_80pct": 12.85,
+        "ponr_85pct": 6.48,
+        "ponr_90pct": 3.06,
+        "ponr_95pct": 0.75
+      },
+      "20-30 мин": {
+        "count": 37394,
+        "avg_yes": 0.5021,
+        "avg_no": 0.4979,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.2447,
+        "no_volatility": 0.2447,
+        "avg_velocity": -0.008,
+        "avg_momentum": 0.0045,
+        "dust_1pct": 0.0,
+        "dust_2pct": 0.06,
+        "dust_3pct": 1.15,
+        "dust_5pct": 2.92,
+        "dust_10pct": 7.81,
+        "dust_15pct": 16.54,
+        "dust_20pct": 26.45,
+        "ponr_70pct": 50.17,
+        "ponr_75pct": 39.23,
+        "ponr_80pct": 27.64,
+        "ponr_85pct": 17.62,
+        "ponr_90pct": 8.5,
+        "ponr_95pct": 3.29
+      },
+      "30-40 мин": {
+        "count": 37438,
+        "avg_yes": 0.491,
+        "avg_no": 0.509,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.302,
+        "no_volatility": 0.302,
+        "avg_velocity": -0.0152,
+        "avg_momentum": -0.0002,
+        "dust_1pct": 0.81,
+        "dust_2pct": 2.85,
+        "dust_3pct": 5.75,
+        "dust_5pct": 9.96,
+        "dust_10pct": 23.17,
+        "dust_15pct": 34.2,
+        "dust_20pct": 44.59,
+        "ponr_70pct": 64.85,
+        "ponr_75pct": 55.81,
+        "ponr_80pct": 45.52,
+        "ponr_85pct": 35.25,
+        "ponr_90pct": 24.18,
+        "ponr_95pct": 10.85
+      },
+      "40-50 мин": {
+        "count": 37414,
+        "avg_yes": 0.4895,
+        "avg_no": 0.5105,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.3609,
+        "no_volatility": 0.3609,
+        "avg_velocity": 0.0091,
+        "avg_momentum": 0.0025,
+        "dust_1pct": 7.27,
+        "dust_2pct": 13.89,
+        "dust_3pct": 21.0,
+        "dust_5pct": 30.09,
+        "dust_10pct": 45.99,
+        "dust_15pct": 54.48,
+        "dust_20pct": 61.11,
+        "ponr_70pct": 76.12,
+        "ponr_75pct": 69.09,
+        "ponr_80pct": 61.67,
+        "ponr_85pct": 55.08,
+        "ponr_90pct": 46.65,
+        "ponr_95pct": 31.6
+      },
+      "50-60 мин": {
+        "count": 37437,
+        "avg_yes": 0.4924,
+        "avg_no": 0.5076,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.4364,
+        "no_volatility": 0.4364,
+        "avg_velocity": -0.0112,
+        "avg_momentum": -0.002,
+        "dust_1pct": 43.26,
+        "dust_2pct": 51.62,
+        "dust_3pct": 58.16,
+        "dust_5pct": 66.39,
+        "dust_10pct": 74.63,
+        "dust_15pct": 79.37,
+        "dust_20pct": 83.17,
+        "ponr_70pct": 89.54,
+        "ponr_75pct": 86.73,
+        "ponr_80pct": 83.48,
+        "ponr_85pct": 79.7,
+        "ponr_90pct": 75.1,
+        "ponr_95pct": 67.29
+      }
+    },
+    "XRP": {
+      "0-10 мин": {
+        "count": 35342,
+        "avg_yes": 0.5023,
+        "avg_no": 0.4977,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.1379,
+        "no_volatility": 0.1379,
+        "avg_velocity": -0.0089,
+        "avg_momentum": 0.0077,
+        "dust_1pct": 0.0,
+        "dust_2pct": 0.0,
+        "dust_3pct": 0.07,
+        "dust_5pct": 0.2,
+        "dust_10pct": 0.7,
+        "dust_15pct": 2.01,
+        "dust_20pct": 3.76,
+        "ponr_70pct": 14.65,
+        "ponr_75pct": 6.9,
+        "ponr_80pct": 3.84,
+        "ponr_85pct": 2.11,
+        "ponr_90pct": 0.81,
+        "ponr_95pct": 0.23
+      },
+      "10-20 мин": {
+        "count": 37029,
+        "avg_yes": 0.5052,
+        "avg_no": 0.4948,
+        "avg_spread": 0.0,
+        "yes_volatility": 0.2171,
+        "no_volatility": 0.2171,
+        "avg_velocity": 0.0045,
+        "avg_momentum": 0.0059,
+        "dust_1pct": 0.0,
+        "dust_2pct": 0.01,
+        "dust_3pct": 0.04,
+        "dust_5pct": 0.68,
+        "dust_10pct": 5.34,
+        "dust_15pct": 12.4,
+        "dust_20pct": 18.69,
+        "ponr_70pct": 40.3,
+        "ponr_75pct": 28.96,
+        "ponr_80pct": 19.34,
+        "ponr_85pct": 13.18,
+        "ponr_90pct": 5.84,
+        "ponr_95pct": 0.83
+      },
+      "20-30 мин": {
+        "count": 37089,
+        "avg_yes": 0.502,
+        "avg_no": 0.498,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.266,
+        "no_volatility": 0.266,
+        "avg_velocity": -0.0113,
+        "avg_momentum": 0.0007,
+        "dust_1pct": 0.0,
+        "dust_2pct": 0.22,
+        "dust_3pct": 1.95,
+        "dust_5pct": 5.07,
+        "dust_10pct": 14.45,
+        "dust_15pct": 24.48,
+        "dust_20pct": 33.45,
+        "ponr_70pct": 53.82,
+        "ponr_75pct": 44.13,
+        "ponr_80pct": 34.37,
+        "ponr_85pct": 25.4,
+        "ponr_90pct": 15.1,
+        "ponr_95pct": 5.53
+      },
+      "30-40 мин": {
+        "count": 37116,
+        "avg_yes": 0.4848,
+        "avg_no": 0.5152,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.3197,
+        "no_volatility": 0.3197,
+        "avg_velocity": -0.0289,
+        "avg_momentum": 0.0003,
+        "dust_1pct": 0.68,
+        "dust_2pct": 3.55,
+        "dust_3pct": 7.74,
+        "dust_5pct": 14.52,
+        "dust_10pct": 29.64,
+        "dust_15pct": 40.91,
+        "dust_20pct": 50.84,
+        "ponr_70pct": 68.68,
+        "ponr_75pct": 60.15,
+        "ponr_80pct": 51.73,
+        "ponr_85pct": 41.99,
+        "ponr_90pct": 30.65,
+        "ponr_95pct": 15.7
+      },
+      "40-50 мин": {
+        "count": 37151,
+        "avg_yes": 0.4863,
+        "avg_no": 0.5137,
+        "avg_spread": 0.0,
+        "yes_volatility": 0.3743,
+        "no_volatility": 0.3743,
+        "avg_velocity": 0.0227,
+        "avg_momentum": 0.0027,
+        "dust_1pct": 7.64,
+        "dust_2pct": 15.2,
+        "dust_3pct": 22.05,
+        "dust_5pct": 32.14,
+        "dust_10pct": 50.49,
+        "dust_15pct": 60.0,
+        "dust_20pct": 67.04,
+        "ponr_70pct": 80.54,
+        "ponr_75pct": 74.59,
+        "ponr_80pct": 67.72,
+        "ponr_85pct": 60.84,
+        "ponr_90pct": 51.51,
+        "ponr_95pct": 33.57
+      },
+      "50-60 мин": {
+        "count": 37144,
+        "avg_yes": 0.4892,
+        "avg_no": 0.5108,
+        "avg_spread": -0.0,
+        "yes_volatility": 0.4329,
+        "no_volatility": 0.4329,
+        "avg_velocity": 0.0056,
+        "avg_momentum": 0.0038,
+        "dust_1pct": 38.94,
+        "dust_2pct": 46.38,
+        "dust_3pct": 52.64,
+        "dust_5pct": 61.85,
+        "dust_10pct": 73.78,
+        "dust_15pct": 79.98,
+        "dust_20pct": 83.38,
+        "ponr_70pct": 89.68,
+        "ponr_75pct": 86.79,
+        "ponr_80pct": 83.71,
+        "ponr_85pct": 80.33,
+        "ponr_90pct": 74.66,
+        "ponr_95pct": 63.04
+      }
+    }
+  },
+  "streaks": {
+    "Bitcoin": {
+      "current_streak": -5,
+      "up_rate_24h": 37.5,
+      "max_up_streak": 7,
+      "max_down_streak": 8,
+      "last_outcomes": [
+        "UP",
+        "DOWN",
+        "UP",
+        "DOWN",
+        "UP",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN"
+      ]
+    },
+    "Ethereum": {
+      "current_streak": -1,
+      "up_rate_24h": 45.8,
+      "max_up_streak": 5,
+      "max_down_streak": 6,
+      "last_outcomes": [
+        "UP",
+        "DOWN",
+        "UP",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "UP",
+        "DOWN"
+      ]
+    },
+    "Solana": {
+      "current_streak": 2,
+      "up_rate_24h": 54.2,
+      "max_up_streak": 5,
+      "max_down_streak": 6,
+      "last_outcomes": [
+        "UP",
+        "DOWN",
+        "UP",
+        "UP",
+        "UP",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "UP",
+        "UP"
+      ]
+    },
+    "XRP": {
+      "current_streak": 2,
+      "up_rate_24h": 50.0,
+      "max_up_streak": 6,
+      "max_down_streak": 6,
+      "last_outcomes": [
+        "UP",
+        "DOWN",
+        "UP",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "DOWN",
+        "UP",
+        "UP"
+      ]
+    }
+  },
+  "ponr_stats": {
+    "Bitcoin": {
+      "70pct": {
+        "times_reached": 0,
+        "hold_rate": 0.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 0
+      },
+      "75pct": {
+        "times_reached": 0,
+        "hold_rate": 0.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 0
+      },
+      "80pct": {
+        "times_reached": 224,
+        "hold_rate": 85.3,
+        "reversal_rate": 14.7,
+        "avg_time_reached": 27.9
+      },
+      "85pct": {
+        "times_reached": 9,
+        "hold_rate": 77.8,
+        "reversal_rate": 22.2,
+        "avg_time_reached": 33.4
+      },
+      "90pct": {
+        "times_reached": 1,
+        "hold_rate": 100.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 33.5
+      },
+      "95pct": {
+        "times_reached": 1,
+        "hold_rate": 100.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 59.6
+      }
+    },
+    "Ethereum": {
+      "70pct": {
+        "times_reached": 0,
+        "hold_rate": 0.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 0
+      },
+      "75pct": {
+        "times_reached": 0,
+        "hold_rate": 0.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 0
+      },
+      "80pct": {
+        "times_reached": 221,
+        "hold_rate": 88.7,
+        "reversal_rate": 11.3,
+        "avg_time_reached": 25.2
+      },
+      "85pct": {
+        "times_reached": 13,
+        "hold_rate": 100.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 24.8
+      },
+      "90pct": {
+        "times_reached": 1,
+        "hold_rate": 100.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 13.2
+      },
+      "95pct": {
+        "times_reached": 0,
+        "hold_rate": 0.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 0
+      }
+    },
+    "Solana": {
+      "70pct": {
+        "times_reached": 0,
+        "hold_rate": 0.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 0
+      },
+      "75pct": {
+        "times_reached": 0,
+        "hold_rate": 0.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 0
+      },
+      "80pct": {
+        "times_reached": 219,
+        "hold_rate": 85.8,
+        "reversal_rate": 14.2,
+        "avg_time_reached": 27.2
+      },
+      "85pct": {
+        "times_reached": 13,
+        "hold_rate": 92.3,
+        "reversal_rate": 7.7,
+        "avg_time_reached": 26.4
+      },
+      "90pct": {
+        "times_reached": 2,
+        "hold_rate": 100.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 31.0
+      },
+      "95pct": {
+        "times_reached": 1,
+        "hold_rate": 100.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 24.2
+      }
+    },
+    "XRP": {
+      "70pct": {
+        "times_reached": 0,
+        "hold_rate": 0.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 0
+      },
+      "75pct": {
+        "times_reached": 0,
+        "hold_rate": 0.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 0
+      },
+      "80pct": {
+        "times_reached": 223,
+        "hold_rate": 91.0,
+        "reversal_rate": 9.0,
+        "avg_time_reached": 25.0
+      },
+      "85pct": {
+        "times_reached": 9,
+        "hold_rate": 100.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 21.8
+      },
+      "90pct": {
+        "times_reached": 1,
+        "hold_rate": 100.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 59.8
+      },
+      "95pct": {
+        "times_reached": 0,
+        "hold_rate": 0.0,
+        "reversal_rate": 0.0,
+        "avg_time_reached": 0
+      }
+    }
+  },
+  "reversal_stats": {
+    "Bitcoin": {
+      "dust_1pct": {
+        "times_in_dust": 222,
+        "times_won": 1,
+        "conversion_rate": 0.5
+      },
+      "dust_2pct": {
+        "times_in_dust": 226,
+        "times_won": 3,
+        "conversion_rate": 1.3
+      },
+      "dust_3pct": {
+        "times_in_dust": 228,
+        "times_won": 3,
+        "conversion_rate": 1.3
+      },
+      "dust_5pct": {
+        "times_in_dust": 232,
+        "times_won": 5,
+        "conversion_rate": 2.2
+      },
+      "dust_10pct": {
+        "times_in_dust": 244,
+        "times_won": 13,
+        "conversion_rate": 5.3
+      },
+      "dust_15pct": {
+        "times_in_dust": 265,
+        "times_won": 32,
+        "conversion_rate": 12.1
+      },
+      "dust_20pct": {
+        "times_in_dust": 285,
+        "times_won": 51,
+        "conversion_rate": 17.9
+      }
+    },
+    "Ethereum": {
+      "dust_1pct": {
+        "times_in_dust": 221,
+        "times_won": 0,
+        "conversion_rate": 0.0
+      },
+      "dust_2pct": {
+        "times_in_dust": 224,
+        "times_won": 0,
+        "conversion_rate": 0.0
+      },
+      "dust_3pct": {
+        "times_in_dust": 231,
+        "times_won": 2,
+        "conversion_rate": 0.9
+      },
+      "dust_5pct": {
+        "times_in_dust": 233,
+        "times_won": 4,
+        "conversion_rate": 1.7
+      },
+      "dust_10pct": {
+        "times_in_dust": 247,
+        "times_won": 17,
+        "conversion_rate": 6.9
+      },
+      "dust_15pct": {
+        "times_in_dust": 261,
+        "times_won": 28,
+        "conversion_rate": 10.7
+      },
+      "dust_20pct": {
+        "times_in_dust": 280,
+        "times_won": 46,
+        "conversion_rate": 16.4
+      }
+    },
+    "Solana": {
+      "dust_1pct": {
+        "times_in_dust": 210,
+        "times_won": 1,
+        "conversion_rate": 0.5
+      },
+      "dust_2pct": {
+        "times_in_dust": 214,
+        "times_won": 2,
+        "conversion_rate": 0.9
+      },
+      "dust_3pct": {
+        "times_in_dust": 223,
+        "times_won": 5,
+        "conversion_rate": 2.2
+      },
+      "dust_5pct": {
+        "times_in_dust": 228,
+        "times_won": 7,
+        "conversion_rate": 3.1
+      },
+      "dust_10pct": {
+        "times_in_dust": 242,
+        "times_won": 15,
+        "conversion_rate": 6.2
+      },
+      "dust_15pct": {
+        "times_in_dust": 255,
+        "times_won": 24,
+        "conversion_rate": 9.4
+      },
+      "dust_20pct": {
+        "times_in_dust": 274,
+        "times_won": 42,
+        "conversion_rate": 15.3
+      }
+    },
+    "XRP": {
+      "dust_1pct": {
+        "times_in_dust": 198,
+        "times_won": 1,
+        "conversion_rate": 0.5
+      },
+      "dust_2pct": {
+        "times_in_dust": 204,
+        "times_won": 3,
+        "conversion_rate": 1.5
+      },
+      "dust_3pct": {
+        "times_in_dust": 208,
+        "times_won": 5,
+        "conversion_rate": 2.4
+      },
+      "dust_5pct": {
+        "times_in_dust": 222,
+        "times_won": 11,
+        "conversion_rate": 5.0
+      },
+      "dust_10pct": {
+        "times_in_dust": 246,
+        "times_won": 22,
+        "conversion_rate": 8.9
+      },
+      "dust_15pct": {
+        "times_in_dust": 261,
+        "times_won": 32,
+        "conversion_rate": 12.3
+      },
+      "dust_20pct": {
+        "times_in_dust": 272,
+        "times_won": 41,
+        "conversion_rate": 15.1
+      }
+    }
+  }
+}
